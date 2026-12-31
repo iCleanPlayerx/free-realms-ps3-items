@@ -39,7 +39,7 @@ h1{font-size:25px;line-height:1.2;margin:0 0 4px;text-shadow:0 2px 2px #1d3560}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 12px;margin-top:14px}
 .c{background:none;border:0;padding:0;color:#fff;cursor:pointer;font-size:13px;line-height:1.3;text-align:center;content-visibility:auto;contain-intrinsic-size:150px 245px}.c img{display:block;width:100%;aspect-ratio:.732;object-fit:contain;margin-bottom:5px;background:#25476d;border-radius:7px}.c:hover{color:#ffd76a}.c small{color:#d3e0f5}
 /* old game page */
-.old .r{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(235px,46%),1fr))}.old .t img{height:auto;aspect-ratio:5/4}.faces{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.faces i{display:block;width:70px;height:70px;border-radius:6px;box-shadow:0 0 0 2px #25476d}
+.old .r{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(235px,46%),1fr))}.old .t img{height:auto;aspect-ratio:5/4}.ads .t img{aspect-ratio:2/1}.faces{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.faces i{display:block;width:70px;height:70px;border-radius:6px;box-shadow:0 0 0 2px #25476d}
 .bits{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}.bits img{max-width:120px;max-height:120px}
 .none{padding:30px 0}
 .foot{max-width:1160px;margin:18px auto 0;padding:14px 18px;background:#17301fe0;color:#e6efe4;font-size:14px}.foot p{margin:0 0 8px}.foot p:last-child{margin:0}
