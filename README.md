@@ -1,6 +1,6 @@
 # Free Realms pictures
 
-Item icons, screenshots, concept art and trading cards from Free Realms (2009-2014).
+Item icons, screenshots, concept art, trading cards and old loading screens from Free Realms (2009-2014).
 
 https://icleanplayerx.github.io/free-realms-ps3-items/
 
